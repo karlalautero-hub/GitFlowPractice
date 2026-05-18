@@ -93,3 +93,22 @@ La práctica usa una versión guiada de Git Flow:
 - `hotfix/readme-typo`: rama para una corrección menor.
 
 Los workflows de GitHub Actions crean y cierran issues automáticamente a medida que el estudiante avanza.
+
+## Cómo ejecutar el proyecto
+
+1. Instalar dependencias
+
+```bash
+npm install
+```
+
+2. Ejecutar la API
+
+```bash
+npm start
+```
+
+3. Abrir en el navegador
+
+http://localhost:3000/api/estado
+
