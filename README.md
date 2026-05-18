@@ -112,3 +112,8 @@ npm start
 
 http://localhost:3000/api/estado
 
+## Endpoint principal
+
+GET /api/estado
+
+Este endpoint devuelve el estado actual de la API y confirma que el servidor funciona correctamente.
